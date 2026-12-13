@@ -18,6 +18,7 @@
   font-family: var(--main-font);
   font-size: 18px;
   font-weight: var(--font-weight-regular);
+  font-variation-settings: 'wght' var(--font-weight-regular);
   background-color: var(--background-light);
   background-image: var(--page-background);
   background-size: cover;
@@ -70,6 +71,7 @@
   padding: 4px 10px;
   font-size: 18px;
   font-weight: var(--font-weight-heading);
+  font-variation-settings: 'wght' var(--font-weight-heading);
   line-height: 1.2222;
 }
 
@@ -111,13 +113,27 @@
   }
 }
 
-.card__image_filter-gray { filter: grayscale(0.68); }
-.card__image_filter-vivid { filter: saturate(3.2); }
-.card__image_filter-hue { filter: hue-rotate(25deg); }
-.card__image_filter-inverted { filter: invert(0.78); }
-.card__image_filter-sepia { filter: sepia(0.9); }
-.card__image_filter-blur { filter: blur(12px); }
-.card__image_filter-memory { filter: hue-rotate(155deg) sepia(0.56) brightness(0.78); }
+.card__image_filter-gray {
+  filter: grayscale(0.68);
+}
+.card__image_filter-vivid {
+  filter: saturate(3.2);
+}
+.card__image_filter-hue {
+  filter: hue-rotate(25deg);
+}
+.card__image_filter-inverted {
+  filter: invert(0.78);
+}
+.card__image_filter-sepia {
+  filter: sepia(0.9);
+}
+.card__image_filter-blur {
+  filter: blur(12px);
+}
+.card__image_filter-memory {
+  filter: hue-rotate(155deg) sepia(0.56) brightness(0.78);
+}
 
 .card__body {
   display: grid;
