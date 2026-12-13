@@ -1,1 +1,23 @@
-/* В этом файле будут храниться все значения переменных в исходном состоянии, а так же их изменения в зависимости от ширины устройства */
+:root {
+  --main-font: Inter, Arial, sans-serif;
+  --accent-font: 'Press Start 2P', 'Courier New', monospace;
+  --font-weight-regular: 400;
+  --font-weight-heading: 785;
+  --ink: #000;
+  --paper: #fff;
+  --grid-color: #d3d3d3;
+  --background-light: #e7e7e7;
+  --background-dark: #1a1a1a;
+  --heart-accent: #ff0000;
+  --page-width: min(100%, clamp(375px, calc(260.56px + 30.52vw), 700px));
+  --logo-size: min(13.067vw, clamp(49px, calc(43.37px + 1.5vw), 65px));
+  --title-size: clamp(14px, calc(10.83px + 0.845vw), 23px);
+  --header-gap: clamp(98px, calc(100.704px - 0.188vw), 100px);
+  --header-padding: clamp(120px, calc(117.18px + 0.751vw), 128px);
+  --label-offset: 25px;
+  --border: 2px solid var(--ink);
+  --page-background:
+    repeating-linear-gradient(90deg, var(--grid-color) 0 2px, transparent 2px 4px),
+    repeating-linear-gradient(180deg, var(--grid-color) 0 2px, transparent 2px 4px),
+    linear-gradient(180deg, var(--background-light) 0.01%, var(--background-dark));
+}
